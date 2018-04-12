@@ -9,4 +9,4 @@
 
 ### Recommended Beginning
 * https://learnopengl.com/Introduction
-* this tutorial helps you to get familiar with OpenGL API, learn good practice to debug and profile, yet with computer graphic basic knowledge. Suggest start with this tutorial, then go for edx course.
+* this tutorial helps you to get familiar with OpenGL API, learn good practice to debug and profile, yet sharing computer graphic basic knowledge. Suggest start with this tutorial, then go for edx course.
